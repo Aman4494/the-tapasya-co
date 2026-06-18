@@ -1,0 +1,15 @@
+{
+  "short_name": "Tapasya Co.",
+  "name": "The Tapasya Co. — Mindful Living",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "64x64"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2D1B00",
+  "background_color": "#F5F0E8"
+}
